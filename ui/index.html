@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>User Management</h1>
+
+    <form id="userForm">
+      <h2>Create / Update User</h2>
+      <input type="hidden" id="userId" />
+
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="phone" placeholder="Phone (10 digits)" required />
+      <input type="text" id="addr" placeholder="Address" />
+      <input type="text" id="otp" placeholder="OTP (optional)" />
+      <label>
+        <input type="checkbox" id="verified" /> Verified
+      </label>
+
+      <button type="submit">Save User</button>
+    </form>
+
+    <h2>All Users</h2>
+    <table id="usersTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Address</th>
+          <th>Verified</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
